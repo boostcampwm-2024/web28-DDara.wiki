@@ -28,7 +28,7 @@
     </ul>
 
 <details>
-<summary><h1><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">🖨 진행 내용</a></h1></summary>
+<summary><h1><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%96%A8-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9">🖨 진행 내용</a></h1></summary>
 <div markdown="1">
 
 - [[팀빌딩 회의|🎗 프로젝트 관련 링크]]
