@@ -2,7 +2,7 @@
 <h1> 👨‍👨‍👦‍👦 팀 정보 </h1>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C">👨‍💻 팀원 소개</a> </li>
-        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">💁‍♀️ 그라운드 룰</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%E2%9A%96%EF%B8%8F%C2%A0Ground-Rule">💁‍♀️ 그라운드 룰</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">🎴 카드 리스트</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">🎗 프로젝트 관련 링크</a> </li>
     </ul>
