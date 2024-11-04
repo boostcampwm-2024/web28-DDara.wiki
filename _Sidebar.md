@@ -9,7 +9,6 @@
 
 <h1> 📚 프로젝트 관련 문서 </h1>
     <ul>
-        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">🖨 진행 내용</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">📅 일정</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">📌 업데이트 로그</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">⌨ 멘토링 일지</a> </li>
