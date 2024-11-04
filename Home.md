@@ -10,9 +10,9 @@
     <li><a href="#-about-the-project">About The Project</a></li>
     <li><a href="#-wire-frame">Wireframe</a></li> 
     <li><a href="#-link">Link</a></li> 
-    <li><a href="#-about-the-team">About The Team</a></li> 
     <li><a href="#-stack">Stack</a></li> 
     <li><a href="#-architecture">Architecture</a></li>
+    <li><a href="#-about-the-team">About The Team</a></li> 
   </ol>
   
 <br /><br />
