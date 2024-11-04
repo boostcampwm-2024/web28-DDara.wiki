@@ -27,3 +27,16 @@
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">⚖ 컨벤션</a> </li>
     </ul>
+
+<details>
+<summary><h1><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/test">🖨 진행 내용</a></h1></summary>
+<div markdown="1">
+
+- [[팀빌딩 회의|🎗 프로젝트 관련 링크]]
+- [[사전 팀 미팅 회의 내용 정리|🎗 프로젝트 관련 링크]]
+- [[팀빌딩 사전 준비|🎗 프로젝트 관련 링크]]
+- [[사전 팀 미팅 일지|🎗 프로젝트 관련 링크]]
+- [[사전 팀 미팅 일정 정하기 및 사전 준비|🎗 프로젝트 관련 링크]]
+
+</div>
+</details>
