@@ -28,9 +28,8 @@
     </ul>
 
 <h1>[[🖨 진행 내용|🖨 진행 내용]] </h1>
-
 <details>
-<summary><h3><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%96%A8-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9">📚 정리본</a></h3></summary>
+<summary><h3>📚 정리본</h3></summary>
 <div markdown="1">
 
 - [[📚 프로젝트 요약|📚 프로젝트 요약]] (작성일 : 2024/10/31)
@@ -44,7 +43,7 @@
 </details>
 
 <details>
-<summary><h3><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%96%A8-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9">📝 회의록</a></h3></summary>
+<summary><h3>📝 회의록</h3></summary>
 <div markdown="1">
 
 - [[📝 백로그 회의|📝 백로그 회의]] (작성일 : 2024/11/05)
@@ -60,7 +59,7 @@
 </details>
 
 <details>
-<summary><h3><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%96%A8-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9">👀 사전 준비</a></h3></summary>
+<summary><h3>👀 사전 준비</h3></summary>
 <div markdown="1">
 
 - [[👀 아이디어 회의 사전 준비|👀 아이디어 회의 사전 준비]] (작성일 : 2024/10/28)
