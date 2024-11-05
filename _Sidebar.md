@@ -27,7 +27,7 @@
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%E2%9A%96-%EC%BB%A8%EB%B2%A4%EC%85%98">⚖ 컨벤션</a> </li>
     </ul>
 
-<h1> 🖨 진행 내용 </h1>
+<h1>[[🖨 진행 내용|🖨 진행 내용]] </h1>
 
 <details>
 <summary><h3><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%96%A8-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9">정리본</a></h3></summary>
