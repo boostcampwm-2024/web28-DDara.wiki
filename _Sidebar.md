@@ -20,7 +20,7 @@
 <h1> 📐 프로젝트 기획 </h1>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%92%A1-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">💡 기능 명세</a> </li>
-        <li><a href="">📕 용어 사전</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%93%95-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84">📕 용어 사전</a> </li>
     </ul>
 
 <h1> 💻 개발 문서 </h1>
