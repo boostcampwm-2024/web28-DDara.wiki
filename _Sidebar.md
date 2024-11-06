@@ -59,6 +59,7 @@
 </div>
 </details>
 
+<details>
 <summary><h3>📑 데일리스크럼</h3></summary>
 <div markdown="1">
 
