@@ -5,7 +5,7 @@
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%E2%9A%96%EF%B8%8F%C2%A0Ground-Rule">💁‍♀️ 그라운드 룰</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%8E%B4-%EC%B9%B4%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8">🎴 카드 리스트</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%8E%97-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A0%A8-%EB%A7%81%ED%81%AC">🎗 프로젝트 관련 링크</a> </li>
-        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%8E%97-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A0%A8-%EB%A7%81%ED%81%AC">🖼 갤러리</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%96%BC-%EA%B0%A4%EB%9F%AC%EB%A6%AC">🖼 갤러리</a> </li>
     </ul>
 
 <h1> 📚 프로젝트 관련 문서 </h1>
