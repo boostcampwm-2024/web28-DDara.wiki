@@ -9,7 +9,6 @@
 
 <h1> 📚 프로젝트 관련 문서 </h1>
     <ul>
-        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%93%85-%EC%9D%BC%EC%A0%95">📅 일정</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%93%8C-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%A1%9C%EA%B7%B8">📌 업데이트 로그</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%E2%8C%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">⌨ 멘토링 일지</a> </li>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%93%8A-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EA%B3%A0-%EB%AC%B8%EC%84%9C">📊 프로젝트 참고 문서</a> </li>
