@@ -26,7 +26,7 @@
 <h1> 💻 개발 문서 </h1>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%E2%9A%96-%EC%BB%A8%EB%B2%A4%EC%85%98">⚖ 컨벤션</a> </li>
-        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%E2%9A%96-%EC%BB%A8%EB%B2%A4%EC%85%98">🕹 개발 내용</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%95%B9-%EA%B0%9C%EB%B0%9C-%EB%82%B4%EC%9A%A9">🕹 개발 내용</a> </li>
     </ul>
 
 <h1>[[🖨 진행 내용|🖨 진행 내용]] </h1>
