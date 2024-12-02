@@ -1,4 +1,11 @@
 
+<h1> 💻 개발 문서 </h1>
+    <ul>
+        <li><a href="https://harsh-flier-3c0.notion.site/133b1b2b649180648a0fe8dcecbc12ea?pvs=4">⚖ 개발/학습 기록 바로가기</a> </li>
+    </ul>
+
+
+<!--
 <h1> 👨‍👨‍👦‍👦 팀 정보 </h1>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web28-DDara/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C">👨‍💻 팀원 소개</a> </li>
@@ -80,3 +87,5 @@
 
 </div>
 </details>
+
+-->
