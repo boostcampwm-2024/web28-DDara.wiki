@@ -1,3 +1,18 @@
+찾아주셔서 감사합니다!
+
+저희는 기록을 위해 노션을 사용하고 있습니다.
+
+아래 링크로 접속하시면 저희 팀의 보다 더 많은 기록을 확인하실 수 있습니다!
+
+### 개발/학습 기록 모음 바로가기
+
+[개발/학습 기록 모음 바로가기](https://harsh-flier-3c0.notion.site/133b1b2b649180648a0fe8dcecbc12ea?pvs=4)
+
+### 노션 링크
+
+[팀 노션 바로가기](https://harsh-flier-3c0.notion.site/127b1b2b649180e88f70d6a4648924a0?pvs=4)
+
+<!--
 <div align="center">
     <img width="200" alt="image" src="https://github.com/user-attachments/assets/f7973fe3-dd8a-4643-9536-53e63db1f6fe">
     <h2 align="center">선따라 길따라 :: 중장년층을 위한 접근성을 바탕으로 한 위치 기반 서비스</h2>
@@ -72,3 +87,5 @@
 |<a href="https://github.com/juwon5272"><img src="https://github.com/user-attachments/assets/f774ff48-8831-490f-b0fe-b18b024f7916" width="150px;" alt=""/></a>|<a href="https://github.com/leedongyull"><img src="https://github.com/user-attachments/assets/4d682b1f-0f91-4547-8a7d-1f6b00bee674" width="150px;" alt=""/></a>|<a href="https://github.com/effozen"><img src="https://github.com/user-attachments/assets/92bddae1-19ce-4b06-811e-52df15ac726c" width="150px;" alt=""/></a>|<a href="https://github.com/happyhyep"><img src="https://github.com/user-attachments/assets/40ac933c-3e19-4884-a5e9-da2f2298dd72" width="150px;" alt=""/></a>|
 |FE|FE|FE|Full Stack (FE + BE)|
 |<a href="https://github.com/juwon5272">@juwon5272</a>|<a href="https://github.com/leedongyull">@leedongyull</a>|<a href="https://github.com/effozen">@effozen</a>|<a href="https://github.com/happyhyep">@happyhyep</a>|
+
+-->
